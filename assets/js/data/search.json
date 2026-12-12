@@ -107,7 +107,7 @@
     "url": "/posts/How-to-Implement-Horizontal-Pod-Autoscaler-for-an-ASP.NET-Core-App-in-Kubernetes.html",
     "categories": "Kubernetes, HPA",
     "tags": "microsoft, ASP.NET, kubernetes, KubernetesAutoscaling, k8s, Docker",
-    "date": "2025-05-11 00:00:00 +0200",
+    "date": "2026-10-22 00:00:00 +0200",
     
 
 
@@ -124,7 +124,7 @@
     "url": "/posts/Understanding-Cloud-Service-Models.html",
     "categories": "Azure, Cloud",
     "tags": "microsoft, azure, cloud, iaas, paas, saas, faas",
-    "date": "2025-05-09 00:00:00 +0200",
+    "date": "2026-09-22 00:00:00 +0200",
     
 
 
@@ -141,7 +141,7 @@
     "url": "/posts/Azure-Functions-Types-and-C-Examples.html",
     "categories": "Azure, Azure Functions",
     "tags": "microsoft, azure, csharp, c#, azurefunctions",
-    "date": "2025-04-15 00:00:00 +0200",
+    "date": "2026-08-22 00:00:00 +0200",
     
 
 
@@ -158,7 +158,7 @@
     "url": "/posts/Exploring-DotNET-9-New-Developer-Features.html",
     "categories": "C#, DotNet",
     "tags": "microsoft, csharp, c#, dotnet, dotnet9, bestpractices",
-    "date": "2025-04-09 00:00:00 +0200",
+    "date": "2026-07-22 00:00:00 +0200",
     
 
 
@@ -175,7 +175,7 @@
     "url": "/posts/Setting-Up-a-Health-Check-API-with-Application-Insights-in-ASP.NET-Core-and-Deploying-to-Azure.html",
     "categories": "Azure, App Insights",
     "tags": "microsoft, azure, ASP.NET, c#, csharp, AppInsights, dotnet",
-    "date": "2025-03-24 00:00:00 +0100",
+    "date": "2026-06-22 00:00:00 +0200",
     
 
 
